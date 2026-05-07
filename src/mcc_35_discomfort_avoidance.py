@@ -14,7 +14,6 @@ from enum import Enum
 import time
 import uuid
 
-
 # ==================== 枚举定义 ====================
 
 class DiscomfortType(Enum):
